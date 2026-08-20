@@ -1,7 +1,7 @@
 # Companion App
 
 The BlueRetro Companion is a GameCube program that talks to the adapter through
-a controller port. Everything it does — remapping, updating, diagnostics — goes
+a controller port. Everything it does remapping, updating, diagnostics goes
 over that port, so it works with no computer attached, no serial cable, and
 even when Bluetooth on the adapter is not behaving.
 
@@ -13,7 +13,7 @@ even when Bluetooth on the adapter is not behaving.
   an optical drive emulator such as GC Loader or FlippyDrive.
 - A GameCube controller, **or** a Bluetooth pad the adapter can already drive.
   You need something to press buttons with, and a pad with a broken mapping
-  still works for this — the app reads controllers directly rather than through
+  still works for this the app reads controllers directly rather than through
   their mapping.
 
 Nothing else is required for the basics. The internet features additionally
@@ -22,7 +22,7 @@ need a Nintendo Broadband Adapter or a compatible Ethernet adapter.
 ## Running it
 
 Copy `blueretro_companion.dol` onto your card and launch it from Swiss, or
-rename it to your loader's autoboot name. It can live anywhere — the app looks
+rename it to your loader's autoboot name. It can live anywhere the app looks
 in the root of every card it can see **and** in the folder it was launched
 from.
 
@@ -53,12 +53,12 @@ D-pad to move, **A** to select, **START** to exit back to your loader.
 
 | Item | What it does |
 | --- | --- |
-| Remap a controller | Walk through every control and record what you press — see [[Remapping Controllers]] |
-| Apply a premade profile | Load a mapping from a text file instead of capturing it — see [[Premade Profiles]] |
+| Remap a controller | Walk through every control and record what you press see [[Remapping Controllers]] |
+| Apply a premade profile | Load a mapping from a text file instead of capturing it see [[Premade Profiles]] |
 | Live input viewer | Watch raw controller input, and see what kind of controller the adapter thinks it is |
 | Paired devices | List what the adapter has paired with, and forget individual pairings |
 | Settings backup | Save the adapter's whole configuration to a card, and restore it |
-| Update over the internet | One press: check, download, verify and install — see [[Updating Firmware]] |
+| Update over the internet | One press: check, download, verify and install see [[Updating Firmware]] |
 | Update from the card | Install `blueretro.bin` from a card |
 | Storage | Choose which card the app writes to — see [[Storage]] |
 | Tools | Debug log, firmware slots and network tools — see [[Tools and Troubleshooting]] |
@@ -84,7 +84,7 @@ BlueRetro live input viewer
 ```
 
 The second line names the controller. Where the name alone is ambiguous, the
-family follows it in brackets — `N64 Controller  (Switch, NSO N64)` tells you
+family follows it in brackets `N64 Controller  (Switch, NSO N64)` tells you
 it is an NSO pad rather than an original N64 one, and `Pro Controller
 (Switch)` distinguishes it from the Wii U pad of the same name.
 
@@ -103,13 +103,13 @@ that once paired with the adapter can take port one from the controller that
 should have it. This screen lists what is remembered and lets you forget any of
 it, individually or all at once.
 
-Forgetting a device does not disconnect anything that is currently connected —
+Forgetting a device does not disconnect anything that is currently connected
 it removes the stored pairing so it does not claim a port next time.
 
 ## Settings backup
 
-Writes the adapter's entire configuration — every mapping, every profile, every
-option — to `blueretro_config.bin` on your chosen card, and restores it from
+Writes the adapter's entire configuration every mapping, every profile, every
+option to `blueretro_config.bin` on your chosen card, and restores it from
 the same file.
 
 Worth doing before an update, and the fastest way to set up a second adapter
