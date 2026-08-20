@@ -87,11 +87,11 @@ last is the real gate.
 which one is running, and the version in each. **A** boots the highlighted one
 and the adapter restarts.
 
-The choice sticks — a power cycle will not undo it.
+The choice sticks a power cycle will not undo it.
 
 **Factory** is whatever was last flashed over serial. It is never touched by an
 update, which makes it a reliable way back, but check its version on this
-screen before going there: older builds cannot always come forward again.
+screen before going there: older builds cannot always come forward again with the companion app
 
 ### When an update "worked" but nothing changed
 
