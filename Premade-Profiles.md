@@ -3,7 +3,7 @@
 **Apply a premade profile** loads a mapping from a text file on your card
 instead of capturing it button by button. Useful for a layout you already know,
 for setting up several adapters the same way, and for anything the wizard
-cannot express — a button mapped to two outputs, an unusual deadzone, turbo.
+cannot express a button mapped to two outputs, an unusual deadzone, turbo.
 
 Put `blueretro_profiles.txt` in the root of a card. The app reads it from
 whichever card has it.
@@ -41,7 +41,7 @@ The names are exactly what the **Live input viewer** prints, so whatever you
 see on that screen can be typed straight into this file. That is the intended
 way to find a name: press the control and read it off.
 
-Face buttons are by **position, not letter** — `RB_DOWN`, `RB_RIGHT`,
+Face buttons are by **position, not letter** `RB_DOWN`, `RB_RIGHT`,
 `RB_LEFT` and `RB_UP` are the bottom, right, left and top of the diamond as
 your thumb sees it. So the button under your thumb becomes GameCube A whatever
 the pad happens to print on it, which is what makes one profile work across
@@ -83,7 +83,7 @@ The app lists the profiles it found; pick one and it asks which game profile to
 save it to, the same as the wizard.
 
 **A profile replaces the whole mapping for that controller**, so list
-everything it should do — anything you leave out is not mapped. The reset,
+everything it should do anything you leave out is not mapped. The reset,
 pairing and power off combos are the exception: they are added for you and do
 not need listing.
 
@@ -93,6 +93,6 @@ end, so a typo costs you one mapping rather than the whole file.
 
 ## A starting point
 
-A `blueretro_profiles.txt` with a documented `[GameCube default]` profile —
-what the adapter ships with — is included in the release. Copy it to your card
+A `blueretro_profiles.txt` with a documented `[GameCube default]` profile
+what the adapter ships with is included in the release. Copy it to your card
 and edit from there.
