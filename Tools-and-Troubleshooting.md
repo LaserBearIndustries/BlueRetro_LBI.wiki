@@ -31,9 +31,8 @@ resolvers.
 
 ## Clock and timezone
 
-The GameCube keeps its clock on a small battery. If that battery is flat or
-disconnected and on an adapter installation it is often disconnected the
-console has no idea what day it is, and everything the app writes to a card is
+The GameCube keeps its clock with a small battery. If that battery is dead or
+disconnected the console has no idea what day it is, and everything the app writes to a card is
 dated 1991.
 
 **Set it from the internet** fetches the time and sets both the running clock
@@ -42,11 +41,7 @@ and the console's own clock.
 **Change the timezone** is the other half. Network time is UTC, and no time
 service can know where the console is, so the offset is a list to pick from:
 21 zones, with summer time handled per zone Arizona and Queensland do not
-shift, their neighbours do.
-
-The zone is written into **the console's own settings**, which is where the
-console keeps this itself. Once set, the clock comes up in local time on every
-boot with the app not involved, and other software on the machine sees it too.
+shift, their neighbors do.
 
 It is also saved to your card, because that setting lives on the same battery
 as the clock. A console with the battery disconnected forgets both, and the
