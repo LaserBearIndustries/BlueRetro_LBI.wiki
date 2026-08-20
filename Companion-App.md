@@ -41,7 +41,7 @@ adapter. They are separate things on separate release cycles and are not
 expected to match.
 
 If `adapter` reads `not detected`, the app could not find an adapter on any
-port. Check that it is seated, and that the console is on.
+port. It may not be running a firmware that supports the app. 
 
 > **The adapter version is the one to check after an update.** If it did not
 > change, the update did not take, whatever else the screen said. See
