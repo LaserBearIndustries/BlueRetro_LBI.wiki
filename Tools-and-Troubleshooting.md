@@ -21,7 +21,7 @@ does not get there.
 | Check for updates without installing | Says what is available and changes nothing |
 | Set the clock | See [below](#clock-and-timezone) |
 
-Bring the adapter up first — the other three need it. If it fails there, the
+Bring the adapter up first the other three need it. If it fails there, the
 problem is the cable, the adapter or the DHCP server, and nothing further along
 is worth trying.
 
@@ -32,7 +32,7 @@ resolvers.
 ## Clock and timezone
 
 The GameCube keeps its clock on a small battery. If that battery is flat or
-disconnected — and on an adapter installation it is often disconnected — the
+disconnected and on an adapter installation it is often disconnected the
 console has no idea what day it is, and everything the app writes to a card is
 dated 1991.
 
@@ -41,7 +41,7 @@ and the console's own clock.
 
 **Change the timezone** is the other half. Network time is UTC, and no time
 service can know where the console is, so the offset is a list to pick from:
-21 zones, with summer time handled per zone — Arizona and Queensland do not
+21 zones, with summer time handled per zone Arizona and Queensland do not
 shift, their neighbours do.
 
 The zone is written into **the console's own settings**, which is where the
@@ -64,7 +64,7 @@ It works when Bluetooth is broken, which is the point of it.
 
 1. Open **Tools → Debug log** and start a capture. Starting one rewinds it, so
    anything from before is discarded.
-2. Reproduce the problem — pair the controller, press the buttons that do
+2. Reproduce the problem pair the controller, press the buttons that do
    nothing.
 3. Come back and save it.
 
@@ -83,7 +83,7 @@ receiving before any mapping is applied, which splits the problem cleanly in
 two:
 
 - **Buttons appear on that screen.** The adapter is receiving the pad fine and
-  the mapping is the problem. Remap it — see [[Remapping Controllers]].
+  the mapping is the problem. Remap it see [[Remapping Controllers]].
 - **Nothing appears.** The adapter is receiving reports it cannot decode. Note
   what the second line says the controller is, and send a debug log.
 
@@ -133,5 +133,5 @@ GALE01=Super Smash Bros. Melee
 GM8E01=Metroid Prime
 ```
 
-Games not listed show their ID code instead, which still works — it is just
+Games not listed show their ID code instead, which still works it is just
 harder to read.
