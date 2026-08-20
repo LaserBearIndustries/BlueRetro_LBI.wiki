@@ -2,7 +2,7 @@
 
 **Remap a controller** walks through every GameCube control in turn and records
 what you press for it. It reads the pad directly rather than through its
-current mapping, so a controller that is mapped wrongly — or not at all — can
+current mapping, so a controller that is mapped wrongly or not at all can
 still be used to answer the prompts.
 
 The pad being remapped stops driving the game while this is happening, and
@@ -54,7 +54,7 @@ controller with the control being asked for highlighted.
 - **Tap** the control you want to use for it.
 - **Hold** anything to cancel the whole wizard.
 
-Sticks are captured as a whole rather than one direction at a time — sweep the
+Sticks are captured as a whole rather than one direction at a time sweep the
 stick in a full circle and it takes the pair.
 
 Between prompts the wizard waits for the controller to sit still. If that takes
@@ -85,10 +85,10 @@ steps back, this is the way out, and it really does change nothing.
 ## After saving
 
 The mapping takes effect immediately; no restart. You are offered the chance to
-map another controller — press something on the next pad first, since the
+map another controller, press something on the next pad first, since the
 wizard remaps whichever device reported most recently.
 
-The adapter's own gestures — reset, pairing, power off and the rest — are added
+The adapter's own gestures, reset, pairing, power off and the rest are added
 to every mapping automatically, so a remap can never cost you the ability to
 power the console down from the pad. You do not need to capture them and there
 is no prompt for them.
