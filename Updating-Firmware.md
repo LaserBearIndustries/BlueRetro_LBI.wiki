@@ -61,13 +61,16 @@ Update from the card
 Whichever card is selected under [[Storage]] comes first in that list.
 
 Before flashing, the screen shows what is installed, what is on the card, and
-which card it came from. Check the `from` line if you have several cards —
+which card it came from. Check the `from` line if you have several cards
 that is the whole reason it is printed.
 
 ## HW1 and HW2
 
+HW1 Generally refers to external dongles like those made by RetroTime,
+HW2 Generally refers to internal adapters like the ones by Laser Bear Industries, but also includes DIY installs
+
 The two adapter revisions take different firmware, and crossing them can leave
-an adapter unable to answer the console at all — which is the repair path most
+an adapter unable to answer the console at all which is the repair path most
 owners have, so it is worth not losing.
 
 Three things have to agree: what the adapter says it is, what the manifest says
