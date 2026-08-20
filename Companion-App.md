@@ -10,7 +10,7 @@ even when Bluetooth on the adapter is not behaving.
 - A Laser Bear GameCube BlueRetro adapter, installed and running Laser Bear
   firmware.
 - A way to run homebrew: Swiss on an SD Gecko, an SD2SP2, a MemCard PRO GC, or
-  an optical drive emulator such as GC Loader or FlippyDrive.
+  an optical drive emulator such as GC Loader or FlippyDrive. (FlippyDrive not currently supported for writing to or reading updates from)
 - A GameCube controller, **or** a Bluetooth pad the adapter can already drive.
   You need something to press buttons with, and a pad with a broken mapping
   still works for this the app reads controllers directly rather than through
