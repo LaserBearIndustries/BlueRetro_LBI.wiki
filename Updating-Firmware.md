@@ -21,9 +21,7 @@ What it checks, in this order, before anything reaches the adapter:
 3. The download's SHA-512 is checked against the manifest.
 4. The board type in the image's own header is checked against the adapter.
 
-Only then is the adapter opened for writing. By the time anything is sent, the
-only thing being trusted is a signature made offline with a key that never
-touches a build machine.
+Only then is the adapter initiated for writing.
 
 The download lands on your card as `blueretro_dl.bin` under its own name, so it
 cannot overwrite an image you put there yourself, and a failed install can be
@@ -40,10 +38,7 @@ up a name, and check for updates without installing. See
 Put `blueretro.bin` in the root of a card, or in the folder the app was
 launched from. Both are searched, on every card the app can see.
 
-If there is more than one, you choose — and the choice is made on versions
-rather than on card names, since "sd or carda" is not a question anyone can
-answer:
-
+If there is more than one, you choose. The version of the update is shown to help choose the correct update.
 ```
 Update from the card
 ====================
@@ -70,8 +65,7 @@ HW1 Generally refers to external dongles like those made by RetroTime,
 HW2 Generally refers to internal adapters like the ones by Laser Bear Industries, but also includes DIY installs
 
 The two adapter revisions take different firmware, and crossing them can leave
-an adapter unable to answer the console at all which is the repair path most
-owners have, so it is worth not losing.
+an adapter unable to answer the console at all causing a soft brick. In most cases this can be recovered with the WebApp, but sometimes it results in a brick that requires a serial flash to recover.
 
 Three things have to agree: what the adapter says it is, what the manifest says
 the image is for, and the board name in the downloaded image's own header. The
@@ -94,12 +88,12 @@ The choice sticks a power cycle will not undo it.
 
 **Factory** is whatever was last flashed over serial. It is never touched by an
 update, which makes it a reliable way back, but check its version on this
-screen before going there: older builds cannot always come forward again with the companion app
+screen before going there: older builds cannot always come forward again with the companion app.
 
 ### When an update "worked" but nothing changed
 
 This screen is where to look. An adapter can end up running the older slot, in
-which case everything about the update looked fine and none of it is in effect.
+which case everything about the update looked fine but the adapter booted back into the older firmware.
 
 The reliable check is the **adapter version on the app's front screen**. If it
 did not change after an update, the update is not what is running, whatever the
